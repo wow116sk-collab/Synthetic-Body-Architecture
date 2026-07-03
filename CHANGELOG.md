@@ -3,6 +3,20 @@
 All notable changes to the Synthetic Body Architecture document.
 Format: versions from V1.0 onward; the pre-1.0 development revisions (Rev 1–10) are preserved as history.
 
+## [1.4] — 2026-07-03
+Adds a scope clarification and a watchlist item; rolls up V1.3. Core conclusion unchanged (two biological bottlenecks — perfusion and neuron senescence — remain; the human ceiling is not lifted).
+- **§16.1 two-fork scope clarification** `[USER'S OWN]`: Fork 1 (retain the original biological brain — this track; continuity preserved because the original process never stops) vs Fork 2 (transfer mind-data into a new substrate — a separate CoE track; yields a *copy*, manufactured continuity, not transported continuity). Death-first + single-copy verification removes the rival claimant, not the causal gap (cf. §9 #16).
+- **Watchlist W6** — bottom-up synthetic cells (SpudCell, Adamala / UMN, July 2026 preprint). Adjacent capability; does not touch either bottleneck; watch, not fold.
+- Detailed mind-transfer analysis (physics walls on residue-reading; record-during-life vs residue-read; Parfit / Olson identity question) captured in a separate CoE session log, not folded into this document.
+
+## [1.3] — 2026-06-30
+Folds in research that moved since V1.2.2. Core conclusion unchanged (two biological bottlenecks — long-term perfusion and neuron senescence — remain; the human lifespan ceiling is not lifted).
+- **§16.6 (substantive):** added partial epigenetic reprogramming (cyclic Yamanaka factors) as the active route attacking neuron senescence — neuron-restricted, identity-preserving evidence in aged mice (Antón-Fernández, Ávila & Hernández et al. 2024, *Communications Biology*; foundational work Ocampo et al. 2016) and beginning clinical translation (YouthBio FDA feedback 2025; Life Biosciences ophthalmology to clinic 2026). Softened the earlier "outside any current paradigm" framing. Calibrated as mouse + early-clinical only — does **not** lift the human ceiling; added the cell-identity vs personal-identity distinction.
+- **§7.3 (currency, no change to conclusions):** updated clinical BCI — Paradromics "Connexus" FDA-approved long-term trial; Neuralink N1 investigational status (PRIME study under FDA IDE; Breakthrough Device Designations for speech and vision, 2025). R6 fact-fix: corrected the device name from "Connect-One" to "Connexus". Flagged that multi-year *human* electrode durability is still unproven (sheep >2.5 yr; first U.S. prescription ~2028–2030).
+- **§2.6 (currency, no change to conclusions):** updated solid-state-battery status — semi-solid packs now in production vehicles (NIO/WeLion); validated all-solid automotive cell (Stellantis–Factorial: 375 Wh/kg, 600+ cycles). Still short of the adoption trigger; battery was never a bottleneck.
+- Appendix: four provenance rows added (partial reprogramming; clinical translation; Neuralink investigational status; solid-state validation).
+- **§2.4 / §10.1 thermal scope:** separated the two thermal budgets — perfusion loop sustains + heat-clears the brain only (~20 W, blood-analog fluid path); body-frame actuator/compute heat (hundreds of W) rejected separately. Resolves the 100 W-spec vs whole-system-load mismatch.
+
 ## [1.2.2] — 2026-06-24
 Cosmetic only — no content change.
 - Removed a stale "(new, Rev 9)" marker from the §16.9 header.
