@@ -12,11 +12,11 @@ A fact-fix pass (R7) against primary sources, in the spirit of Rev 10's R6 pass.
 - **§4.3 fact-fix:** Kim et al. 2018 (*Science* 360:998) built an artificial afferent nerve driving a **hybrid reflex arc in an isolated insect-leg preparation** — it did **not** relay sensation to a brain.
 - **§2.6 fact-fix + downgrade:** the Stellantis–Factorial 375 Wh/kg cell is Factorial's **FEST, quasi-solid-state**, not all-solid (its all-solid line is Solstice); the ~6,000–8,000-cycle figure is a **manufacturer claim** by Pure Lithium New Energy (Beijing), not third-party field validation — the same evidence class as the rejected Donut Labs claim — so it drops from `[ESTABLISHED]` to `[THEORETICAL]`.
 - **§7.2 fact-fixes:** neural dust was demonstrated as a **mm-scale** (0.8 × 3 × 1 mm) mote on a rat's **peripheral** nerve and muscle (Seo et al., *Neuron* 91:529, 2016) — sub-100 µm cortical dispersal is a goal, not a result; Precision **Layer 7** has been in humans since **June 2023** (37 patients by April 2025; FDA 510(k) April 2025, ≤30 days), not "2025–2026".
-- **§7.5 fact-fix:** adrenaline acts within seconds, but ACTH peaks ~15 min and cortisol ~30–60 min after a stressor (Herman et al. 2016) — the two loops are now separated, which the hormone controller has to reflect.
+- **§7.5 fact-fix:** adrenaline acts within seconds, but ACTH peaks ~15 min and the adrenal hormone ~30–60 min after a stressor starts (rodent data; Herman et al. 2016) — the two loops are now separated, which the hormone controller has to reflect.
 - **§7.4 fact-fix:** at rest a person loses heat mainly by **radiation (~60%)**, with evaporation ~20%, convection ~15%, conduction ~3%; sweat leads only in heat or exercise.
 - **§5.2 fact-fix:** brain inflow is **four** arteries (2 internal carotid + 2 vertebral), not "4 carotid + 2 vertebral".
 - **§4.2 fact-fix:** the **respiratory** rhythm is generated in the brainstem (pre-Bötzinger complex; Smith et al., *Science* 254:726, 1991), not in the spinal cord — emulating breathing belongs to the artificial-brainstem problem, not the spinal CPG emulator.
-- **§10.3 citation fix:** aldehyde-stabilized cryopreservation is Song & Fahy, *Cryobiology* 71(3):448–458, **2015** (also cited as McIntyre & Fahy), not 2016.
+- **§10.3 citation fix:** aldehyde-stabilized cryopreservation is Song & Fahy, *Cryobiology* 71(3):448–458, **2015** (doi:10.1016/j.cryobiol.2015.09.003), not 2016.
 - **§2.1 cross-reference fix:** the hormone-loop pointer went to §2.6 (Power); it now points to §7.5.
 - Filename carries the version (`synthetic_body_design_V1.5`). `CITATION.cff` brought up to date (it had stood at 1.2.2).
 
