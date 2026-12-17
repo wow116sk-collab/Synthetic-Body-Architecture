@@ -13,7 +13,7 @@
 |---|---|---|---|---|
 | **LMU** | `LMU_V3_25_consolidated` | Cyclic cosmology — matter ladder, dark-energy field, L0 closure, aeon transition | No — declared *contained within* CoE (ontology), but *evidentially firewalled* | `[Fact] [Fact-theory] [Hypothesis] [Speculation] [Design] [Open] [Dead-end] [Auditor]` |
 | **CoE** | `Consciousness_for_Eternity` | Consciousness / substrate / block-universe / survival ledger | Is the container doc (defines the shared ontology) | `[ESTABLISHED] [THEORETICAL] [MINORITY VIEW] [CONTESTED] [HYBRID SYNTHESIS] [USER'S OWN] [SPECULATIVE]` + `[Fact-eq]` |
-| **SB** | `synthetic_body_design_V1_4` | Engineering of a synthetic body / brain-preservation vessel | Yes (engineering brief); couples to CoE at the identity + brain-preservation joints | `[Fact] [Hypothesis] [Speculation] [unverified]` + `[USER'S OWN] [HYBRID SYNTHESIS]` |
+| **SB** | `synthetic_body_design_V1_5` | Engineering of a synthetic body / brain-preservation vessel | Yes (engineering brief); couples to CoE at the identity + brain-preservation joints | `[Fact] [Hypothesis] [Speculation] [unverified]` + `[USER'S OWN] [HYBRID SYNTHESIS]` |
 | **RM** | `Robotic_Mining_Architecture_Notes_2` | Off-world robotic-mining architecture | **Yes — explicitly "not part of LMU cosmology"** (evidential); connects only by method + ontology-chain | `[Fact] [Hypothesis] [Speculation] [unverified]` |
 
 **Tag-system note.** LMU and CoE use *different* legends. Rough cross-map for anyone slicing these apart: LMU `[Fact]` ≈ CoE `[ESTABLISHED]`; LMU `[Hypothesis]` ≈ CoE `[HYBRID SYNTHESIS]`/`[SPECULATIVE]`; both use `[Fact-eq]` the same way (derived-from-Fact with the numbers shown). Do **not** silently merge the two legends when combining files.

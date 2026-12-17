@@ -6,7 +6,7 @@
 Grounded in 2026 technology and active laboratory research.
 
 Author: **Pitarn Rungsiyapornratana** · ORCID [0009-0004-6411-2201](https://orcid.org/0009-0004-6411-2201)
-Current version: **V1.4** · License: **CC-BY-4.0** (see `LICENSE`)
+Current version: **V1.5** · License: **CC-BY-4.0** (see `LICENSE`)
 DOI (concept, always latest): [10.5281/zenodo.20834976](https://doi.org/10.5281/zenodo.20834976)
 
 ---
@@ -29,16 +29,16 @@ A **Phase 1 → 3 roadmap** starts with a real brainstem (A/B) and develops an a
 
 The *engineering* problems are largely solved or de-risked. What remains is **biology, in two distinct forms**:
 
-1. **Acute — long-term brain perfusion.** BrainEx (Vrselja & Sestan, *Nature* 2019) sustains an isolated brain for ~6 hours; a real system needs years. This cannot be engineered around — it must be solved at the tissue level.
+1. **Acute — long-term brain perfusion.** BrainEx (Vrselja & Sestan, *Nature* 2019) sustains an isolated brain for ~6 hours in the peer-reviewed record; the best unpublished industrial figure is ~24 hours (Bexorg), with a funded programme aiming at 14 days. A real system needs years. This cannot be engineered around — it must be solved at the tissue level.
 2. **Chronic — neuron senescence.** Even with perfect perfusion, post-mitotic neurons age, and identity-bearing neurons cannot be replaced (connectome + identity wall). This caps lifespan independently of perfusion.
 
 Radiation is engineering-tractable but more than a thick wall: it needs hydrogen-rich, dose-optimized shielding (cosmic-ray secondary showers) plus independently rad-hardened compute.
 
 ## How to read
 
-- `synthetic_body_design_V1.4.pdf` — rendered, with color-coded epistemic tags. **Start here.**
-- `synthetic_body_design_V1.4.md` — Markdown source (single source of truth).
-- `synthetic_body_design_V1.4.docx` — Word version.
+- `synthetic_body_design_V1.5.pdf` — rendered, with color-coded epistemic tags. **Start here.**
+- `synthetic_body_design_V1.5.md` — Markdown source (single source of truth).
+- `synthetic_body_design_V1.5.docx` — Word version.
 
 ## Epistemic tag legend
 

@@ -3,6 +3,23 @@
 All notable changes to the Synthetic Body Architecture document.
 Format: versions from V1.0 onward; the pre-1.0 development revisions (Rev 1–10) are preserved as history.
 
+## [1.5] — 2026-12-17
+A fact-fix pass (R7) against primary sources, in the spirit of Rev 10's R6 pass. **Core conclusion unchanged** — two biological bottlenecks (perfusion and neuron senescence) remain; the human ceiling is not lifted. Net effect: accuracy / honesty-tightening.
+- **§11.1 (safety, binding):** the "hours of ischemia margin" from accidental-hypothermia cases holds only **while circulation is maintained** — those patients had mechanical CPR and extracorporeal support throughout (Forti et al. 2019). With flow fully stopped, deep hypothermic circulatory arrest is safe for **30–40 min at most** (Gocoł et al. 2021; ~29 min predicted at 15 °C from cerebral Q₁₀ = 2.3, McCullough et al. 1999). Perfusion must therefore be flowing **before** native circulation is cut.
+- **§2.1 / §7.1 / §10.2 (currency):** beside the peer-reviewed ~6 h (BrainEx 2019), the document now records Bexorg's unpublished **~24 h** human-brain figure (>700 brains; propofol-suppressed, no consciousness claimed; *Science* news, May 2026) and the **ARPA-H** award (up to $28.3M, from 4 Sep 2026) to extend 24 h toward **14 days**. Watchlist W2 gate not yet passed (no peer-reviewed human paper).
+- **§10.2:** removed the stale "stability number < 2 days" (a leftover from the pre-Rev-10 "~36 h" figure that contradicted the ~6 h in the same paragraph).
+- **§16.6:** first **human** partial-reprogramming data folded in — Life Biosciences ER-100, first patient dosed 9 Jun 2026, interim Phase 1 on 8 Oct 2026 (3 open-angle-glaucoma participants, lowest dose, well tolerated to Day 56, visual-field improvement in 2 of 3, open-label, no control; NCT07290244). Eye, not brain — bottleneck #2 unchanged; the earlier "no human results yet" was out of date.
+- **§4.3 fact-fix:** Kim et al. 2018 (*Science* 360:998) built an artificial afferent nerve driving a **hybrid reflex arc in an isolated insect-leg preparation** — it did **not** relay sensation to a brain.
+- **§2.6 fact-fix + downgrade:** the Stellantis–Factorial 375 Wh/kg cell is Factorial's **FEST, quasi-solid-state**, not all-solid (its all-solid line is Solstice); the ~6,000–8,000-cycle figure is a **manufacturer claim** by Pure Lithium New Energy (Beijing), not third-party field validation — the same evidence class as the rejected Donut Labs claim — so it drops from `[ESTABLISHED]` to `[THEORETICAL]`.
+- **§7.2 fact-fixes:** neural dust was demonstrated as a **mm-scale** (0.8 × 3 × 1 mm) mote on a rat's **peripheral** nerve and muscle (Seo et al., *Neuron* 91:529, 2016) — sub-100 µm cortical dispersal is a goal, not a result; Precision **Layer 7** has been in humans since **June 2023** (37 patients by April 2025; FDA 510(k) April 2025, ≤30 days), not "2025–2026".
+- **§7.5 fact-fix:** adrenaline acts within seconds, but ACTH peaks ~15 min and cortisol ~30–60 min after a stressor (Herman et al. 2016) — the two loops are now separated, which the hormone controller has to reflect.
+- **§7.4 fact-fix:** at rest a person loses heat mainly by **radiation (~60%)**, with evaporation ~20%, convection ~15%, conduction ~3%; sweat leads only in heat or exercise.
+- **§5.2 fact-fix:** brain inflow is **four** arteries (2 internal carotid + 2 vertebral), not "4 carotid + 2 vertebral".
+- **§4.2 fact-fix:** the **respiratory** rhythm is generated in the brainstem (pre-Bötzinger complex; Smith et al., *Science* 254:726, 1991), not in the spinal cord — emulating breathing belongs to the artificial-brainstem problem, not the spinal CPG emulator.
+- **§10.3 citation fix:** aldehyde-stabilized cryopreservation is Song & Fahy, *Cryobiology* 71(3):448–458, **2015** (also cited as McIntyre & Fahy), not 2016.
+- **§2.1 cross-reference fix:** the hormone-loop pointer went to §2.6 (Power); it now points to §7.5.
+- Filename carries the version (`synthetic_body_design_V1.5`). `CITATION.cff` brought up to date (it had stood at 1.2.2).
+
 ## [1.4] — 2026-07-03
 Adds a scope clarification and a watchlist item; rolls up V1.3. Core conclusion unchanged (two biological bottlenecks — perfusion and neuron senescence — remain; the human ceiling is not lifted).
 - **§16.1 two-fork scope clarification** `[USER'S OWN]`: Fork 1 (retain the original biological brain — this track; continuity preserved because the original process never stops) vs Fork 2 (transfer mind-data into a new substrate — a separate CoE track; yields a *copy*, manufactured continuity, not transported continuity). Death-first + single-copy verification removes the rival claimant, not the causal gap (cf. §9 #16).
